@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculus Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Import Math.js for the Calculus Module -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/11.8.0/math.js"></script>
+</head>
+<body>
+
+<div class="calculator">
+    <!-- The Screen -->
+    <div class="display">
+        <div class="process" id="process"></div>
+        <div class="answer" id="answer">0</div>
+    </div>
+
+    <!-- The Buttons -->
+    <div class="buttons">
+        <button class="btn action" onclick="clearDisplay()">AC</button>
+        <button class="btn action" onclick="deleteLast()">DEL</button>
+        <button class="btn calc-module" onclick="appendValue('x')">x</button>
+        <button class="btn calc-module" onclick="calculateDerivative()">d/dx</button>
+
+        <button class="btn" onclick="appendValue('7')">7</button>
+        <button class="btn" onclick="appendValue('8')">8</button>
+        <button class="btn" onclick="appendValue('9')">9</button>
+        <button class="btn operator" onclick="appendValue('/')">÷</button>
+
+        <button class="btn" onclick="appendValue('4')">4</button>
+        <button class="btn" onclick="appendValue('5')">5</button>
+        <button class="btn" onclick="appendValue('6')">6</button>
+        <button class="btn operator" onclick="appendValue('*')">×</button>
+
+        <button class="btn" onclick="appendValue('1')">1</button>
+        <button class="btn" onclick="appendValue('2')">2</button>
+        <button class="btn" onclick="appendValue('3')">3</button>
+        <button class="btn operator" onclick="appendValue('-')">-</button>
+
+        <button class="btn" onclick="appendValue('.')">.</button>
+        <button class="btn" onclick="appendValue('0')">0</button>
+        <button class="btn operator" onclick="appendValue('^')">^</button>
+        <button class="btn operator" onclick="appendValue('+')">+</button>
+
+        <button class="btn equals" onclick="calculateResult()">=</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
